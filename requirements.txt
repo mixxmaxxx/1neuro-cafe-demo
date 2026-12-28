@@ -1,0 +1,4 @@
+pandas
+openpyxl
+flask
+gunicorn>=22.0,<24
